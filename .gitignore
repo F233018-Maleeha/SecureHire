@@ -1,0 +1,21 @@
+
+node_modules/
+
+# Uploaded files and generated data
+uploads/
+outbox/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite database and temporary files
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/.data-key
+database/backup.sql
+
+# Logs
+*.log
